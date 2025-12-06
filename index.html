@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancer Awareness & Support | Together We Fight</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">💜 Cancer Support</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#quotes" class="nav-link">Inspiration</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Landing Section -->
+    <section id="home" class="landing-section">
+        <div class="banner-overlay"></div>
+        <div class="landing-content">
+            <h1 class="main-heading fade-in">Together, we fight cancer.</h1>
+            <p class="sub-heading fade-in">Awareness, Early Detection & Support for Every Fighter!</p>
+            <a href="#contact" class="cta-button fade-in">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Live Quotes Section -->
+    <section id="quotes" class="quotes-section">
+        <div class="container">
+            <h2 class="section-title">Daily Inspiration</h2>
+            <p class="section-subtitle">Motivational quotes to uplift and inspire</p>
+            
+            <div class="quotes-container" id="quotesContainer">
+                <div class="quote-card loading">
+                    <p>Loading quotes...</p>
+                </div>
+            </div>
+            
+            <button class="refresh-button" id="refreshQuotes">Refresh Quotes</button>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Survivor Stories</h2>
+            <p class="section-subtitle">Real stories of hope, strength, and resilience from our community</p>
+            
+            <div class="testimonials-container" id="testimonialsContainer">
+                <!-- Testimonials will be loaded here -->
+            </div>
+            
+            <button class="refresh-button" id="refreshTestimonials">Load More Stories</button>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">We're here to support you. Reach out anytime.</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Share your thoughts, questions, or how we can help..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Cancer Awareness & Support. Together, we make a difference.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
